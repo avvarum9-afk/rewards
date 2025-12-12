@@ -1,0 +1,416 @@
+[
+  {
+    "customerId": 1,
+    "customerName": "John Doe",
+    "transactionId": "TX1001",
+    "amount": 120.75,
+    "date": "2025-02-10"
+  },
+  {
+    "customerId": 1,
+    "customerName": "John Doe",
+    "transactionId": "TX1002",
+    "amount": 75.5,
+    "date": "2025-03-18"
+  },
+  {
+    "customerId": 1,
+    "customerName": "John Doe",
+    "transactionId": "TX1003",
+    "amount": 45.0,
+    "date": "2025-01-12"
+  },
+  {
+    "customerId": 2,
+    "customerName": "Jane Smith",
+    "transactionId": "TX2001",
+    "amount": 200,
+    "date": "2025-01-05"
+  },
+  {
+    "customerId": 2,
+    "customerName": "Jane Smith",
+    "transactionId": "TX2002",
+    "amount": 15,
+    "date": "2025-03-11"
+  },
+  {
+    "customerId": 2,
+    "customerName": "Jane Smith",
+    "transactionId": "TX2003",
+    "amount": 99.99,
+    "date": "2024-12-01"
+  },
+  {
+    "customerId": 3,
+    "customerName": "Alice Johnson",
+    "transactionId": "TX3001",
+    "amount": 60,
+    "date": "2024-12-22"
+  },
+  {
+    "customerId": 3,
+    "customerName": "Alice Johnson",
+    "transactionId": "TX3002",
+    "amount": 110,
+    "date": "2025-02-02"
+  },
+  {
+    "customerId": 4,
+    "customerName": "Bob Martin",
+    "transactionId": "TX4001",
+    "amount": 49.99,
+    "date": "2025-01-15"
+  },
+  {
+    "customerId": 4,
+    "customerName": "Bob Martin",
+    "transactionId": "TX4002",
+    "amount": 130.5,
+    "date": "2023-11-01"
+  },
+  {
+    "customerId": 5,
+    "customerName": "Chris Lee",
+    "transactionId": "TX5001",
+    "amount": 150,
+    "date": "2025-03-02"
+  },
+  {
+    "customerId": 5,
+    "customerName": "Chris Lee",
+    "transactionId": "TX5002",
+    "amount": 55.25,
+    "date": "2022-08-09"
+  },
+  {
+    "customerId": 6,
+    "customerName": "Debra Wright",
+    "transactionId": "TX6001",
+    "amount": 85,
+    "date": "2023-11-30"
+  },
+  {
+    "customerId": 6,
+    "customerName": "Debra Wright",
+    "transactionId": "TX6002",
+    "amount": 40,
+    "date": "2021-07-02"
+  },
+  {
+    "customerId": 7,
+    "customerName": "Ethan Brown",
+    "transactionId": "TX7001",
+    "amount": 45,
+    "date": "2022-06-14"
+  },
+  {
+    "customerId": 7,
+    "customerName": "Ethan Brown",
+    "transactionId": "TX7002",
+    "amount": 300,
+    "date": "2024-09-20"
+  },
+  {
+    "customerId": 8,
+    "customerName": "Fiona Clark",
+    "transactionId": "TX8001",
+    "amount": 99.99,
+    "date": "2025-02-14"
+  },
+  {
+    "customerId": 8,
+    "customerName": "Fiona Clark",
+    "transactionId": "TX8002",
+    "amount": 120,
+    "date": "2025-03-01"
+  },
+  {
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9001",
+    "amount": 250.5,
+    "date": "2024-11-11"
+  },
+  {
+    "customerId": 10,
+    "customerName": "Hannah Scott",
+    "transactionId": "TX10001",
+    "amount": 70,
+    "date": "2025-01-29"
+  },
+  {
+    "customerId": 11,
+    "customerName": "Ian Thompson",
+    "transactionId": "TX11001",
+    "amount": 130,
+    "date": "2021-07-07"
+  },
+  {
+    "customerId": 12,
+    "customerName": "Julia Roberts",
+    "transactionId": "TX12001",
+    "amount": 55,
+    "date": "2022-08-18"
+  },
+  {
+    "customerId": 13,
+    "customerName": "Karl Young",
+    "transactionId": "TX13001",
+    "amount": 101,
+    "date": "2025-03-20"
+  },
+  {
+    "customerId": 14,
+    "customerName": "Lina Gomez",
+    "transactionId": "TX14001",
+    "amount": 500,
+    "date": "2024-10-10"
+  },
+  {
+    "customerId": 15,
+    "customerName": "Mike Rossi",
+    "transactionId": "TX15001",
+    "amount": 49.5,
+    "date": "2025-03-09"
+  },
+  {
+    "customerId": 2,
+    "customerName": "Jane Smith",
+    "transactionId": "TX2004",
+    "amount": 125.75,
+    "date": "2025-02-20"
+  },
+  {
+    "customerId": 5,
+    "customerName": "Chris Lee",
+    "transactionId": "TX5003",
+    "amount": 210.2,
+    "date": "2024-12-31"
+  },
+  {
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },
+  {
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },
+  {
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 80,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 680,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 580,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 480,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 380,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 280,
+    "date": "2025-03-03"
+  },{
+    "customerId": 9,
+    "customerName": "George King",
+    "transactionId": "TX9002",
+    "amount": 180,
+    "date": "2025-03-03"
+  }
+]

@@ -10,7 +10,10 @@
     "react": "^19.2.1",
     "react-dom": "^19.2.1",
     "react-scripts": "5.0.1",
-    "web-vitals": "^2.1.4"
+    "web-vitals": "^2.1.4",
+    "styled-components": "5.3.10",
+    "prop-types": "15.8.1",
+    "pino": "8.17.0"
   },
   "scripts": {
     "start": "react-scripts start",
