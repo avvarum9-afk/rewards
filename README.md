@@ -505,13 +505,14 @@ PASS  src/tests/RewardsDashboard.test.js
     ✓ displays transactions in table (126ms)
 ```
 
-### Test Coverage Screenshot
-![Test Coverage](screenshots/test-coverage.png)
-*Full test suite showing 83 passed tests with detailed coverage report*
+
 
 ### Success Test Run Screenshot
-![Test Success](screenshots/test-success.png)
+![Test Success](screenshots/test-screenshots)
 *Terminal output showing all tests passing successfully*
+
+### Application Screenshot
+![App Success](screenshots/app-screenshots)
 
 ## Additional Features
 
